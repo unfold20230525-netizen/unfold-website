@@ -17,6 +17,6 @@ images/         … logo.png / ceo.jpg / ogp.png / icons/*.svg
 grep -n "差し替え" index.html
 ```
 
-- LINE友達追加URL（全6か所、`https://lin.ee/xxxxx`）
+- （設定済み）LINE友達追加URL：`https://line.me/R/ti/p/@484dcbvp`（全6か所）
 - 動画URL（`data-video-url` に YouTube のURLを入れると自動で埋め込み）
 - キャッチコピー・サブコピー・事業説明文・代表者名・ロゴ画像
