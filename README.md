@@ -7,7 +7,7 @@
 index.html
 css/style.css   … 色・フォントは :root のCSS変数で管理
 js/main.js      … メニュー、フェードイン、YouTube埋め込みなど
-images/         … logo.png / ceo.jpg / ogp.png / icons/*.svg
+images/         … ceo.jpg / ogp.png / icons/*.svg
 ```
 
 ## 差し替えが必要な箇所
