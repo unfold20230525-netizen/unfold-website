@@ -238,3 +238,23 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .js .fade { opacity: 1; transform: none; }
   .js .fade:not(.is-in) .sec-label i { transform: none; }
 }
+
+/* ===== WORKS & VOICE（導入実績とお客様の声） ===== */
+.works__subhead { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; font-weight: 700; font-size: 18px; color: var(--navy-text); }
+.works__subhead::before { content: ""; width: 4px; height: 1.2em; border-radius: 2px; background: var(--accent); }
+.work-list, .voice-list { display: grid; gap: 20px; }
+.work-list { margin-bottom: 56px; }
+.work-card { display: flex; flex-direction: column; padding: 28px; }
+.work-card__tag { align-self: flex-start; margin-bottom: 12px; padding: 4px 12px; border-radius: 999px; background: var(--tint); font-weight: 700; font-size: 12px; color: var(--accent-deep); }
+.work-card__title { font-weight: 700; font-size: 18px; line-height: 1.5; color: var(--navy-text); }
+.work-card__text { margin-top: 10px; font-size: 14px; line-height: 1.9; }
+.voice-card { position: relative; padding: 36px 28px 28px; }
+.voice-card::before { content: "\201C"; position: absolute; top: 4px; left: 20px; font-family: var(--ff-en); font-weight: 700; font-size: 48px; line-height: 1; color: rgba(79, 179, 232, .4); }
+.voice-card__text { font-size: 15px; line-height: 1.9; }
+.voice-card__name { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 13px; color: var(--sub); text-align: right; }
+@media (min-width: 768px) {
+  .work-list, .voice-list { gap: 24px; }
+  .work-list { grid-template-columns: repeat(3, 1fr); margin-bottom: 72px; }
+  .voice-list { grid-template-columns: repeat(2, 1fr); }
+  .works__subhead { font-size: 20px; }
+}
