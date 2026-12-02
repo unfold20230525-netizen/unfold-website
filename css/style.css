@@ -258,3 +258,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .voice-list { grid-template-columns: repeat(2, 1fr); }
   .works__subhead { font-size: 20px; }
 }
+
+/* ===== VIDEO（システム開発の動画・会社紹介の動画） ===== */
+.video-list { display: grid; gap: 48px; }
+.video-item__label { margin-top: 20px; font-weight: 700; font-size: 12px; letter-spacing: .14em; color: var(--accent-deep); }
+.video-item__title { margin-top: 4px; font-weight: 700; font-size: 20px; line-height: 1.5; color: var(--navy-text); }
+.video-item__text { margin-top: 8px; font-size: 14px; line-height: 1.9; }
+@media (min-width: 1024px) { .video-list { grid-template-columns: repeat(2, 1fr); gap: 40px; } }
+.text-link--soon { color: var(--sub); font-size: 13px; cursor: default; pointer-events: none; }
