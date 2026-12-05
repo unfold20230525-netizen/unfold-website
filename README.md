@@ -24,5 +24,5 @@ grep -n "差し替え" *.html
 - （設定済み）事業内容「詳しく」のリンク先：AIスクール→ai-school.html／アプリ開発→app.html／システム開発→system.html／HP・LP制作・動画制作→ポートフォリオサイト
 - 詳細ページ（ai-school.html / app.html / system.html）の文章：お悩み・内容・特長・流れ・よくある質問。直す場合は各ファイルの `【差し替え】` コメント付近を編集
 - 導入実績・お客様の声（`#works` の仮カード）※後日差し替え予定
-- 動画URL（`data-video-url` に YouTube のURLを入れると自動で埋め込み）
+- （設定済み）動画URL：AIスクール→`https://youtube.com/shorts/sz2CHQkMHRo`／みなログ→`https://youtube.com/shorts/EWJtoFNgAb4`（変更する場合は `data-video-url` を書き換え）
 - キャッチコピー・サブコピー・事業説明文・代表者名・ロゴ画像
